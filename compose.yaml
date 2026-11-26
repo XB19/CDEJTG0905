@@ -1,0 +1,9 @@
+name: cdej-tg0905
+
+services:
+  site:
+    build: .
+    image: cdej-tg0905:latest
+    restart: unless-stopped
+    ports:
+      - "${PORT:-8080}:80"
